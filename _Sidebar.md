@@ -1,0 +1,18 @@
+# 🚀 Путеводитель SachkovTech
+
+Добро пожаловать в базу знаний курса по .NET Fullstack разработке.
+
+### Основные разделы
+- [📖 Гайд для новичков](./Guides) — с чего начать и как учиться.
+- [🏗️ Интенсив 1: Архитектура](./Intensive-Architecture) — проектирование и Clean Architecture.
+- [🗄️ Интенсив 2: Базы данных](./Intensive-Databases) — PostgreSQL и EF Core.
+- [🔐 Интенсив 3: Auth & Identity](./Intensive-Auth) — безопасность в микросервисах.
+- [🏁 Fullstack Марафон](./Marathon-Fullstack) — проект от нуля до продакшена.
+- [📦 Специализированные модули](./Modules-List) — Тестирование, S3, Инфраструктура.
+- [💼 Карьера и поиск работы](./Career-Center) — резюме и записи собеседований.
+- [🎙️ Архив созвонов и ревью](./Archive) — записи еженедельных встреч.
+
+### Ресурсы организации
+- [Репозитории SachkovTech](https://github.com/orgs/SachkovTech/repositories)
+- [Доска с заданиями](https://github.com/orgs/SachkovTech/projects/8/views/1)
+- [Задачи по проекту курса](https://github.com/orgs/SachkovTech/projects/1/views/1)
