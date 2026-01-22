@@ -25,8 +25,6 @@
 4. **[Frontend для File Service](https://github.com/SachkovTech/tasks/issues/67)**
 5. **[AuthService](https://github.com/SachkovTech/tasks/issues/15)**
 
----
-
 ## 🛠️ Git Workflow: Как выполнять задания
 
 Соблюдение этого регламента обязательно. Это имитация работы в реальной команде.
