@@ -1,6 +1,7 @@
 ### 🧭 Навигация
 - [[Домашняя страница|Home]]
 - [[Гайд по курсу|Guide]]
+- [Задачи](https://github.com/orgs/SachkovTech/projects/8/views/1)
 
 ### 🏗️ Интенсивы
 - [[1. Архитектура .NET|Intensive-Architecture]]
