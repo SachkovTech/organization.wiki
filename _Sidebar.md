@@ -1,6 +1,6 @@
 ### 🧭 Навигация
 - [[Домашняя страница|Home]]
-- [[🏁 Марафон Fullstack|Marathon-Fullstack-Lessons]]
+- [[Гайд по курсу|Guides]]
 
 ### 🏗️ Интенсивы
 - [[1. Архитектура .NET|Intensive-Architecture]]
