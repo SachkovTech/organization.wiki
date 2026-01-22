@@ -13,17 +13,17 @@
 
 ---
 
-## 🛤️ Порядок выполнения (Core Track)
+## 🛤️ Порядок выполнения
 
-Соблюдай эту последовательность, так как каждый следующий модуль может зависеть от предыдущего [web:147].
+Соблюдай эту последовательность, так как каждый следующий модуль может зависеть от предыдущего.
 
-1. **[Directory Service](https://github.com/SachkovTech/tasks/issues/1)** — фундамент проекта, работа с архитектурой.
+1. **[Directory Service](https://github.com/SachkovTech/tasks/issues/1)** — фундамент проекта, работа с архитектурой, базами данных.
 2. **[Shared](https://github.com/SachkovTech/tasks/issues/8)** — создание общих библиотек и NuGet-пакетов.
 3. **Разветвление (на твой выбор)**:
    - Либо **[Frontend для Directory Service](https://github.com/SachkovTech/tasks/issues/63)** (если хочешь сразу видеть UI).
    - Либо **[File Service](https://github.com/SachkovTech/tasks/issues/9)** (если идешь по пути бэкенда).
-4. **[Frontend для File Service](https://github.com/SachkovTech/tasks/issues/67)** — выполняется строго после реализации File Service.
-5. **[AuthService](https://github.com/SachkovTech/tasks/issues/15)** — финальный этап: аутентификация и безопасность.
+4. **[Frontend для File Service](https://github.com/SachkovTech/tasks/issues/67)**
+5. **[AuthService](https://github.com/SachkovTech/tasks/issues/15)**
 
 ---
 
