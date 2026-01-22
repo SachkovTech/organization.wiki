@@ -9,7 +9,7 @@
  - [ВТОРОЙ ИНТЕНСИВ](https://t.me/+N54Px2ffds5lYjdi)
  - [МАРАФОН](https://t.me/+4TNUoz4-Sx0wMmIy)
 
-2. Отправь [мне](https://t.me/Kirill_Sachkov) свой github аккаунт, я добавлю тебя в [организацию](https://github.com/SachkovTech). [Напиши мне](https://t.me/Kirill_Sachkov)
+2. Отправь [мне](https://t.me/Kirill_Sachkov) свой github аккаунт, я добавлю тебя в [организацию](https://github.com/SachkovTech).
 
 3. Прочитай гайд по прохождению курса, это база. [📖 Гайд для новичков](./Guides)
 
