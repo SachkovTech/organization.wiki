@@ -2,6 +2,8 @@
 
 Прохождение курса базируется на принципе **Active Learning**: ты изучаешь теорию и сразу применяешь её в коде. Все задачи находятся здесь: [Доска задач SachkovTech](https://github.com/orgs/SachkovTech/projects/8).
 
+---
+
 ## 📺 Алгоритм работы с уроками
 
 В каждой задаче на GitHub есть ссылки на видеоуроки. 
@@ -24,6 +26,8 @@
    - Либо **[File Service](https://github.com/SachkovTech/tasks/issues/9)** (если идешь по пути бэкенда).
 4. **[Frontend для File Service](https://github.com/SachkovTech/tasks/issues/67)**
 5. **[AuthService](https://github.com/SachkovTech/tasks/issues/15)**
+
+---
 
 ## 🛠️ Git Workflow: Как выполнять задания
 
