@@ -5,9 +5,13 @@
 ### Старт
 
 1. Вступи в эти каналы, чтобы иметь доступ к урокам
-   - [ПЕРВЫЙ ИНТЕНСИВ](https://t.me/+TlDSIRYK6jE1OTY6)
-   - [ВТОРОЙ ИНТЕНСИВ](https://t.me/+N54Px2ffds5lYjdi)
-   - [МАРАФОН](https://t.me/+4TNUoz4-Sx0wMmIy)
+ - [ПЕРВЫЙ ИНТЕНСИВ](https://t.me/+TlDSIRYK6jE1OTY6)
+ - [ВТОРОЙ ИНТЕНСИВ](https://t.me/+N54Px2ffds5lYjdi)
+ - [МАРАФОН](https://t.me/+4TNUoz4-Sx0wMmIy)
+
+2. Отправь (мне)[https://t.me/Kirill_Sachkov] свой github аккаунт, я добавлю тебя в (организацию)[https://github.com/SachkovTech]. [Напиши мне](https://t.me/Kirill_Sachkov)
+
+3. Прочитай гайд по прохождению курса, это база. [📖 Гайд для новичков](./Guides)
 
 ### Основные разделы
 - [📖 Гайд для новичков](./Guides) — с чего начать и как учиться.
