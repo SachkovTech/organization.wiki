@@ -22,8 +22,3 @@
 - [📦 Специализированные модули](./Modules-List) — Тестирование, S3, Инфраструктура.
 - [💼 Карьера и поиск работы](./Career-Center) — резюме и записи собеседований.
 - [🎙️ Архив созвонов и ревью](./Archive) — записи еженедельных встреч.
-
-### Ресурсы организации
-- [Репозитории SachkovTech](https://github.com/orgs/SachkovTech/repositories)
-- [Доска с заданиями](https://github.com/orgs/SachkovTech/projects/8/views/1)
-- [Задачи по проекту курса](https://github.com/orgs/SachkovTech/projects/1/views/1)
