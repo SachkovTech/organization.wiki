@@ -1,16 +1,30 @@
-# Навигация
+### 🧭 Навигация
+- [[Домашняя страница|Home]]
+- [[🏁 Марафон Fullstack|Marathon-Fullstack-Lessons]]
 
-### Основные разделы
-- [📖 Гайд для новичков](./Guides) — с чего начать и как учиться.
-- [🏗️ Интенсив 1: Архитектура](./Intensive-Architecture) — проектирование и Clean Architecture.
-- [🗄️ Интенсив 2: Базы данных](./Intensive-Databases) — PostgreSQL и EF Core.
-- [🔐 Интенсив 3: Auth & Identity](./Intensive-Auth) — безопасность в микросервисах.
-- [🏁 Fullstack Марафон](./Marathon-Fullstack) — проект от нуля до продакшена.
-- [📦 Специализированные модули](./Modules-List) — Тестирование, S3, Инфраструктура.
-- [💼 Карьера и поиск работы](./Career-Center) — резюме и записи собеседований.
-- [🎙️ Архив созвонов и ревью](./Archive) — записи еженедельных встреч.
+### 🏗️ Интенсивы
+- [[1. Архитектура .NET|Intensive-Architecture]]
+- [[2. Базы данных (SQL/EF)|Intensive-Databases]]
+- [[3. Auth & Identity|Intensive-Auth]]
 
-### Ресурсы организации
+### 📦 Специальные модули
+- [[🧪 Тестирование|Modules-Testing]]
+- [[☁️ S3 Хранилище|Modules-S3-Storage]]
+- [[📡 Коммуникация|Modules-Communication]]
+- [[🎨 Фронтенд (Next.js)|Modules-Frontend]]
+- [[🐳 Инфраструктура|Modules-Infrastructure]]
+
+### 💼 Карьерный центр
+- [[📄 Резюме и Портфолио|Career-Resume-Examples]]
+- [[🤝 Записи собеседований|Career-Mock-Interviews]]
+- [[🎙️ Архив созвонов|Archive-Meetings]]
+- [[✔️ Ревью проектов|Archive-Reviews]]
+
+### 📖 Полезные ссылки
+- [[📚 Все текстовые гайды|Guides-Overview]]
 - [Репозитории SachkovTech](https://github.com/orgs/SachkovTech/repositories)
-- [Доска с заданиями](https://github.com/orgs/SachkovTech/projects/8/views/1)
-- [Задачи по проекту курса](https://github.com/orgs/SachkovTech/projects/1/views/1)
+- [Доска задач (Project)](https://github.com/orgs/SachkovTech/projects/8)
+
+---
+> [!TIP]
+> Используйте `Ctrl + F` для быстрого поиска по названиям тем.
