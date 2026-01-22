@@ -3,7 +3,7 @@
 Прохождение курса строиться на выполнении заданий и просмтра видеоуроков. Все задачи находятся [здесь](https://github.com/orgs/SachkovTech/projects/8).
 
 У каждого задания есть ссылки на видеоуроки, которые нужно посмотреть для выполнения задач.
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2a9776c4-78e8-4a26-9c38-3edb9ab41b91" />
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/2a9776c4-78e8-4a26-9c38-3edb9ab41b91" />
 
 Уроки преставляют из себя видео, на которых я объясняю разные темы, пишу код и реализую различный функционал.
 
