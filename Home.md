@@ -5,9 +5,9 @@
 ### Старт
 
 1. Вступи в эти каналы, чтобы иметь доступ к урокам
-   - ПЕРВЫЙ ИНТЕНСИВ (https://t.me/+TlDSIRYK6jE1OTY6)
-   - ВТОРОЙ ИНТЕНСИВ (https://t.me/+N54Px2ffds5lYjdi)
-   - МАРАФОН (https://t.me/+4TNUoz4-Sx0wMmIy)
+   - [ПЕРВЫЙ ИНТЕНСИВ](https://t.me/+TlDSIRYK6jE1OTY6)
+   - [ВТОРОЙ ИНТЕНСИВ](https://t.me/+N54Px2ffds5lYjdi)
+   - [МАРАФОН](https://t.me/+4TNUoz4-Sx0wMmIy)
 
 ### Основные разделы
 - [📖 Гайд для новичков](./Guides) — с чего начать и как учиться.
